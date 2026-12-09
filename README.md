@@ -14,7 +14,7 @@ Technical presentation for **Team Project – IT**.
 Replace all three TODO entries with real, accessible URLs in **each student's own repository**.
 
 - **This student's GitHub repository:** https://github.com/79787/presentation-micronaut-rest-api.git
-- **Shared YouTube recording:** **TODO: paste the uploaded recording URL**
+- **Shared YouTube recording:** https://www.youtube.com/watch?v=ZgmES4F9opQ
 - **Direct editable PowerPoint URL:** https://vistulaedu-my.sharepoint.com/:p:/g/personal/dpavlen2_stu_vistula_edu_pl/IQCFfwwh41QZRryRWmv8WHK0AXh9d6doo-6yIAmyqw91NJ8?e=1Uo3aU
 
 
