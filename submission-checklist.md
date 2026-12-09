@@ -2,9 +2,7 @@
 
 **Topic A13:** Micronaut: Building a Java REST Application  
 **Authors:** Denys Pavlenko (79787) and Arsenii Kravets (79792)  
-**Deadline:** Wednesday, 9 December 2026, 23:59, Europe/Warsaw
 
-The assignment requires one shared presentation and recording. **Each student must publish their own complete repository copy and submit individually in Platon.**
 
 ## Materials and content
 
