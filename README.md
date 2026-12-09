@@ -9,8 +9,6 @@ Technical presentation for **Team Project – IT**.
 | Denys Pavlenko | 79787 | `79787` | Slides 1–17|
 | Arsenii Kravets | 79792 | `79792` | Slides 18–34|
 
-**TODO before submission:** describe each person's actual preparation, research, technical checking, slide editing and recording work. Link to the corresponding commits or pull requests. The speaking allocation above is a proposed plan, not evidence that either person has completed particular work. Keep the contribution history when copying the shared repository.
-
 ## Submission links
 
 Replace all three TODO entries with real, accessible URLs in **each student's own repository**.
