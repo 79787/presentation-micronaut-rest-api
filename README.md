@@ -1,8 +1,6 @@
 # Micronaut: Building a Java REST Application
 
-Technical presentation for **Team Project – IT**, topic **A13**, **Basic track (assignment grade 3.0)**.
-
-This English presentation explains Micronaut through an illustrative book catalogue API. The planned speaking time is **46 minutes across 34 slides**, with the same complete 5,611-word English narration in the PowerPoint speaker notes and a separate TXT file. The 46-minute plan assumes approximately 122 spoken words per minute. The submitted video must actually run for at least 40 minutes. Planned timings do not establish the duration of a recording.
+Technical presentation for **Team Project – IT**.
 
 ## Authors and contributions
 
