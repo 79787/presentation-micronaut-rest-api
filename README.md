@@ -13,11 +13,10 @@ Technical presentation for **Team Project – IT**.
 
 Replace all three TODO entries with real, accessible URLs in **each student's own repository**.
 
-- **This student's GitHub repository:** **TODO: paste this repository's full URL**
+- **This student's GitHub repository:** https://github.com/79787/presentation-micronaut-rest-api.git
 - **Shared YouTube recording:** **TODO: paste the uploaded recording URL**
-- **Direct editable PowerPoint URL:** **TODO: paste the full URL to presentation.pptx in this repository**
+- **Direct editable PowerPoint URL:** https://vistulaedu-my.sharepoint.com/:p:/g/personal/dpavlen2_stu_vistula_edu_pl/IQCFfwwh41QZRryRWmv8WHK0AXh9d6doo-6yIAmyqw91NJ8?e=1Uo3aU
 
-An unlisted YouTube video is acceptable. The lecturer must be able to access the repository, video and editable PowerPoint.
 
 ## Presentation materials
 
