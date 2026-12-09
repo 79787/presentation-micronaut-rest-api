@@ -8,8 +8,8 @@ This English presentation explains Micronaut through an illustrative book catalo
 
 | Team member | Student ID | Course GitHub username | Proposed speaking allocation |
 | --- | --- | --- | --- |
-| Denys Pavlenko | 79787 | `79787` | Slides 1–17, planned 23:10 |
-| Arsenii Kravets | 79792 | `79792` | Slides 18–34, planned 22:50 |
+| Denys Pavlenko | 79787 | `79787` | Slides 1–17|
+| Arsenii Kravets | 79792 | `79792` | Slides 18–34|
 
 **TODO before submission:** describe each person's actual preparation, research, technical checking, slide editing and recording work. Link to the corresponding commits or pull requests. The speaking allocation above is a proposed plan, not evidence that either person has completed particular work. Keep the contribution history when copying the shared repository.
 
